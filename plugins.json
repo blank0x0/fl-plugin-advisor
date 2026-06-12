@@ -1,0 +1,499 @@
+{
+  "plugins": [
+    {
+      "name": "Serum",
+      "vendor": "Xfer Records",
+      "tier": "paid",
+      "category": "Synths & Sound Design",
+      "summary": "Industry-standard wavetable synth with pristine sound and a huge preset ecosystem.",
+      "strengths": [
+        { "match": ["dubstep", "future bass", "edm", "electro", "riddim"], "weight": 3, "reason": "Serum is the de facto standard for modern EDM sound design — most dubstep/future bass preset packs and tutorials are built around it." },
+        { "match": ["bass", "growl", "wobble", "aggressive"], "weight": 3, "reason": "its wavetable warping and FM modes excel at aggressive, evolving bass growls and wobbles." },
+        { "match": ["lead", "pluck", "supersaw", "melody"], "weight": 2, "reason": "clean unison stacking makes huge supersaw leads and tight plucks easy." },
+        { "match": ["synthwave", "house", "techno", "trance", "pop"], "weight": 2, "reason": "its massive preset library covers virtually every electronic genre, so you can start from something close to your target sound." }
+      ]
+    },
+    {
+      "name": "Vital",
+      "vendor": "Vital Audio",
+      "tier": "free",
+      "category": "Synths & Sound Design",
+      "summary": "Free spectral-warping wavetable synth — Serum-class power at zero cost.",
+      "strengths": [
+        { "match": ["dubstep", "future bass", "edm", "bass", "growl", "wobble"], "weight": 3, "reason": "Vital matches Serum's wavetable bass-design power for free — drag-and-drop modulation makes growls and movement fast to dial in." },
+        { "match": ["pad", "ambient", "atmosphere", "evolving", "texture"], "weight": 3, "reason": "its spectral warping and text-to-wavetable features create lush, evolving pads and textures few other synths can." },
+        { "match": ["lead", "pluck", "melody", "chill", "lofi"], "weight": 2, "reason": "it covers melodic duties well, and being free, it's the best first synth to learn serious sound design on." },
+        { "match": ["budget", "free"], "weight": 3, "reason": "it's completely free with no strings attached." }
+      ]
+    },
+    {
+      "name": "Sytrus",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Synths & Sound Design",
+      "summary": "FL Studio's deep FM/subtractive hybrid synth — the classic FL workhorse.",
+      "strengths": [
+        { "match": ["fm", "bell", "pluck", "keys", "metallic"], "weight": 3, "reason": "its 6-operator FM engine nails bells, electric pianos, plucks and metallic tones that subtractive synths struggle with." },
+        { "match": ["trance", "edm", "melody", "lead"], "weight": 2, "reason": "it's behind countless classic FL trance and EDM leads — the factory presets are a goldmine." },
+        { "match": ["budget", "free", "stock"], "weight": 2, "reason": "it ships with FL Studio (Producer Edition and up), so there's nothing to buy." }
+      ]
+    },
+    {
+      "name": "Harmor",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Synths & Sound Design",
+      "summary": "Additive/resynthesis powerhouse — manipulate audio and images as synthesis sources.",
+      "strengths": [
+        { "match": ["dubstep", "growl", "bass", "resample", "experimental"], "weight": 3, "reason": "Harmor's image and audio resynthesis was the original secret weapon of FL dubstep producers — drag a sound in and mangle its harmonics directly." },
+        { "match": ["texture", "ambient", "evolving", "sound design", "glitch"], "weight": 3, "reason": "additive synthesis plus image synthesis makes it unmatched for alien textures and evolving soundscapes." },
+        { "match": ["supersaw", "edm", "lead"], "weight": 2, "reason": "its unison engine produces some of the biggest, cleanest supersaws available anywhere." }
+      ]
+    },
+    {
+      "name": "FLEX",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Synths & Sound Design",
+      "summary": "Free preset-based ROMpler with packs covering most modern genres.",
+      "strengths": [
+        { "match": ["beginner", "fast", "preset", "workflow"], "weight": 3, "reason": "FLEX is preset-first with macro knobs — the fastest way to a usable sound when you don't want to program a synth." },
+        { "match": ["trap", "hip hop", "pop", "rnb", "drill"], "weight": 2, "reason": "its free and paid packs are heavy on modern trap/pop keys, plucks, and bell tones." },
+        { "match": ["keys", "piano", "bell", "pad"], "weight": 2, "reason": "it covers bread-and-butter keys, bells, and pads without any sound-design effort." }
+      ]
+    },
+    {
+      "name": "3x Osc",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Synths & Sound Design",
+      "summary": "Dead-simple 3-oscillator synth — the classic starting point for 808s and subs.",
+      "strengths": [
+        { "match": ["808", "sub", "bass", "trap", "drill", "phonk"], "weight": 3, "reason": "a single sine in 3x Osc with a pitch envelope is still one of the cleanest ways to build a custom 808/sub from scratch." },
+        { "match": ["beginner", "simple", "chiptune", "8-bit"], "weight": 2, "reason": "its bare-bones design is perfect for learning synthesis basics and for raw chiptune-style square/saw tones." }
+      ]
+    },
+    {
+      "name": "Transistor Bass",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Synths & Sound Design",
+      "summary": "Image-Line's TB-303 emulation with built-in sequencer.",
+      "strengths": [
+        { "match": ["acid", "techno", "house", "303"], "weight": 3, "reason": "it's a faithful 303 emulation — squelchy acid basslines for techno and house are exactly what it was built for." },
+        { "match": ["bass", "analog", "retro"], "weight": 1, "reason": "its analog-modeled filter gives basslines a gritty, classic character." }
+      ]
+    },
+    {
+      "name": "Kontakt",
+      "vendor": "Native Instruments",
+      "tier": "paid",
+      "category": "Synths & Sound Design",
+      "summary": "The standard sampler platform hosting thousands of orchestral and acoustic libraries.",
+      "strengths": [
+        { "match": ["orchestral", "cinematic", "strings", "brass", "film", "score", "epic"], "weight": 3, "reason": "virtually every serious orchestral library (Spitfire, Cinematic Studio, Heavyocity) runs in Kontakt — it's unavoidable for realistic cinematic work." },
+        { "match": ["piano", "guitar", "realistic", "acoustic", "world", "ethnic"], "weight": 3, "reason": "for realistic acoustic instruments — pianos, guitars, world instruments — sampled Kontakt libraries beat synthesis every time." },
+        { "match": ["rnb", "soul", "jazz"], "weight": 1, "reason": "its keys and mallet libraries (e-pianos, vibes) are staples of soulful productions." }
+      ]
+    },
+    {
+      "name": "LABS / Spitfire Originals",
+      "vendor": "Spitfire Audio",
+      "tier": "free",
+      "category": "Synths & Sound Design",
+      "summary": "Free, beautifully recorded instrument series — strings, pianos, choirs, textures.",
+      "strengths": [
+        { "match": ["orchestral", "cinematic", "strings", "piano", "choir", "film", "score"], "weight": 2, "reason": "LABS gives you genuinely cinematic-quality strings, soft pianos, and choirs for free — the best no-budget entry into orchestral sounds." },
+        { "match": ["lofi", "ambient", "chill", "texture", "emotional", "sad"], "weight": 2, "reason": "its soft pianos and textural instruments are all over lofi and ambient productions." }
+      ]
+    },
+    {
+      "name": "FL Keys / FLEX Pianos",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Synths & Sound Design",
+      "summary": "Stock piano options inside FL Studio.",
+      "strengths": [
+        { "match": ["piano", "keys", "ballad", "pop", "rnb"], "weight": 1, "reason": "for quick piano sketches the stock options are serviceable before you invest in a sampled piano." }
+      ]
+    },
+    {
+      "name": "Drum kits via FPC",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Drums & Sampling",
+      "summary": "FL's pad-based drum sampler — MPC-style kit building.",
+      "strengths": [
+        { "match": ["drums", "hip hop", "boom bap", "trap", "kit", "finger drumming"], "weight": 2, "reason": "FPC organizes your one-shots into playable kits with per-pad tuning, layering, and outputs — the cleanest stock way to manage drum kits." }
+      ]
+    },
+    {
+      "name": "Slicex",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Drums & Sampling",
+      "summary": "Loop slicer that maps sliced breaks and vocal chops across the keyboard.",
+      "strengths": [
+        { "match": ["dnb", "drum and bass", "jungle", "breakbeat", "break"], "weight": 3, "reason": "Slicex auto-slices breaks to keys so you can rearrange and resequence them — the core technique of jungle and DnB drum work." },
+        { "match": ["chop", "vocal chop", "sample", "boom bap", "hip hop"], "weight": 3, "reason": "it's the fastest stock tool for chopping samples and vocals and replaying the slices melodically." }
+      ]
+    },
+    {
+      "name": "Edison",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Drums & Sampling",
+      "summary": "FL's built-in audio editor/recorder for sampling and resampling.",
+      "strengths": [
+        { "match": ["sample", "resample", "vinyl", "record", "chop", "boom bap", "phonk"], "weight": 2, "reason": "Edison makes the sample-record-flip workflow seamless — record anything on the mixer, trim it, and drag it straight into the playlist or Slicex." }
+      ]
+    },
+    {
+      "name": "RC-20 Retro Color",
+      "vendor": "XLN Audio",
+      "tier": "paid",
+      "category": "Effects & Character",
+      "summary": "Lo-fi character box: vinyl noise, wobble, saturation, and vintage degradation.",
+      "strengths": [
+        { "match": ["lofi", "vintage", "vinyl", "dusty", "nostalgic", "tape", "warm"], "weight": 3, "reason": "RC-20 is the lo-fi plugin — wow/flutter, vinyl crackle, and saturation in one box define the modern lofi/chillhop sound." },
+        { "match": ["hip hop", "boom bap", "rnb", "chill", "phonk"], "weight": 2, "reason": "a touch of its noise and flutter glues sampled drums and keys into that warm, aged pocket." }
+      ]
+    },
+    {
+      "name": "Vinyl / Tape (stock route: Fruity Vintage-style chain)",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Effects & Character",
+      "summary": "Stock lo-fi recipe: Fruity Blood Overdrive or Distructor for grit + Fruity Filter for tone + noise samples.",
+      "strengths": [
+        { "match": ["lofi", "vintage", "dusty", "budget", "free"], "weight": 1, "reason": "you can approximate the lo-fi sound with stock saturation, filtering, and free crackle samples before buying RC-20." }
+      ]
+    },
+    {
+      "name": "Gross Beat",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Effects & Character",
+      "summary": "Real-time time and volume manipulation — stutters, halftime, tape stops, gating.",
+      "strengths": [
+        { "match": ["trap", "drill", "phonk", "hip hop", "halftime", "stutter"], "weight": 3, "reason": "Gross Beat's halftime and stutter presets are a defining sound of trap and phonk — it's arguably FL Studio's most iconic plugin." },
+        { "match": ["sidechain", "pump", "gate", "glitch", "transition"], "weight": 2, "reason": "its volume curves give you instant sidechain-style pumping, gating, and glitch transitions without routing." }
+      ]
+    },
+    {
+      "name": "ShaperBox 3",
+      "vendor": "Cableguys",
+      "tier": "paid",
+      "category": "Effects & Character",
+      "summary": "Multiband motion toolkit: time, volume, filter, pan, drive, width on drawable LFOs.",
+      "strengths": [
+        { "match": ["sidechain", "pump", "house", "edm", "movement"], "weight": 2, "reason": "its VolumeShaper module is the cleanest way to draw precise sidechain pump without a compressor." },
+        { "match": ["halftime", "glitch", "experimental", "movement", "texture"], "weight": 2, "reason": "multiband time/filter/pan motion adds professional movement to static loops and pads." }
+      ]
+    },
+    {
+      "name": "Valhalla Supermassive",
+      "vendor": "Valhalla DSP",
+      "tier": "free",
+      "category": "Mixing & Space",
+      "summary": "Free huge reverb/delay for massive, otherworldly spaces.",
+      "strengths": [
+        { "match": ["ambient", "atmosphere", "pad", "dreamy", "space", "ethereal", "wide"], "weight": 3, "reason": "Supermassive's enormous lush tails turn anything into an atmosphere — and it's free." },
+        { "match": ["lofi", "chill", "emotional", "vocal"], "weight": 2, "reason": "its softer modes add dreamy depth to keys and vocals without mud." }
+      ]
+    },
+    {
+      "name": "ValhallaRoom / VintageVerb",
+      "vendor": "Valhalla DSP",
+      "tier": "paid",
+      "category": "Mixing & Space",
+      "summary": "$50 workhorse reverbs — arguably the best value in mixing plugins.",
+      "strengths": [
+        { "match": ["vocal", "mixing", "professional", "reverb", "space"], "weight": 2, "reason": "VintageVerb's plate and hall algorithms are on countless commercial records — at $50 it's the standard 'first paid reverb' recommendation." },
+        { "match": ["synthwave", "retro", "80s"], "weight": 2, "reason": "VintageVerb's 1980s-mode big gated and concert hall sounds are exactly the era synthwave references." }
+      ]
+    },
+    {
+      "name": "LuxeVerb / Fruity Reeverb 2",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Mixing & Space",
+      "summary": "FL's stock reverbs — LuxeVerb (FL 21+) is a genuinely modern algorithmic reverb.",
+      "strengths": [
+        { "match": ["reverb", "space", "budget", "free", "mixing"], "weight": 2, "reason": "LuxeVerb (FL 21+) holds its own against paid reverbs — check it before buying anything." },
+        { "match": ["ambient", "pad", "dreamy"], "weight": 1, "reason": "its infinite/freeze modes are great for ambient washes." }
+      ]
+    },
+    {
+      "name": "Fruity Delay 3 / Multiband Delay",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Mixing & Space",
+      "summary": "Stock delays covering standard echoes through spectral multiband trails.",
+      "strengths": [
+        { "match": ["delay", "echo", "dub", "space", "vocal"], "weight": 2, "reason": "Fruity Delay 3 handles tempo-synced echoes and filtered dub throws; Multiband Delay does spectral smears nothing else stock can." },
+        { "match": ["experimental", "glitch", "texture"], "weight": 1, "reason": "Multiband Delay's per-band trails create unique spectral textures." }
+      ]
+    },
+    {
+      "name": "FabFilter Pro-Q 3",
+      "vendor": "FabFilter",
+      "tier": "paid",
+      "category": "Mixing & Space",
+      "summary": "The benchmark EQ: dynamic bands, mid/side, collision detection, pristine UI.",
+      "strengths": [
+        { "match": ["mixing", "mastering", "professional", "clean", "eq"], "weight": 3, "reason": "Pro-Q 3 is the industry-benchmark EQ — dynamic bands and the spectrum-collision view speed up every mixing decision." },
+        { "match": ["vocal", "muddy", "clash"], "weight": 2, "reason": "dynamic EQ bands tame vocal harshness and bass/kick clashes surgically." }
+      ]
+    },
+    {
+      "name": "Fruity Parametric EQ 2",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Mixing & Space",
+      "summary": "FL's stock 7-band parametric EQ with spectrum display.",
+      "strengths": [
+        { "match": ["mixing", "eq", "budget", "free", "beginner"], "weight": 2, "reason": "it covers 95% of everyday EQ work — most pro FL producers still reach for it first." }
+      ]
+    },
+    {
+      "name": "Maximus",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Mixing & Space",
+      "summary": "Stock multiband compressor/limiter/maximizer.",
+      "strengths": [
+        { "match": ["mastering", "loud", "punchy", "glue", "compression"], "weight": 2, "reason": "Maximus handles multiband mastering compression and limiting stock — many FL producers master entirely with it." },
+        { "match": ["bass", "808", "drums"], "weight": 1, "reason": "multiband control keeps 808 lows consistent while leaving the transient snap alone." }
+      ]
+    },
+    {
+      "name": "Fruity Limiter",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Mixing & Space",
+      "summary": "Stock limiter/compressor with sidechain input.",
+      "strengths": [
+        { "match": ["sidechain", "pump", "house", "edm", "compression"], "weight": 2, "reason": "its sidechain input is the classic stock route for kick-triggered ducking." },
+        { "match": ["loud", "mastering", "budget"], "weight": 1, "reason": "a simple, reliable final limiter that ships with every FL edition." }
+      ]
+    },
+    {
+      "name": "OTT",
+      "vendor": "Xfer Records",
+      "tier": "free",
+      "category": "Mixing & Space",
+      "summary": "Free aggressive upward/downward multiband compressor.",
+      "strengths": [
+        { "match": ["dubstep", "future bass", "edm", "bright", "aggressive", "loud"], "weight": 3, "reason": "OTT's extreme multiband squash is a genre-defining sound in dubstep and future bass — and it's free." },
+        { "match": ["pad", "lead", "presence"], "weight": 1, "reason": "low mix amounts bring quiet details forward and add instant polish to synths." }
+      ]
+    },
+    {
+      "name": "FabFilter Pro-L 2",
+      "vendor": "FabFilter",
+      "tier": "paid",
+      "category": "Mixing & Space",
+      "summary": "Transparent true-peak mastering limiter.",
+      "strengths": [
+        { "match": ["mastering", "loud", "professional", "streaming"], "weight": 2, "reason": "Pro-L 2 gets masters loud transparently with proper true-peak and loudness metering for streaming targets." }
+      ]
+    },
+    {
+      "name": "iZotope Ozone",
+      "vendor": "iZotope",
+      "tier": "paid",
+      "category": "Mixing & Space",
+      "summary": "All-in-one AI-assisted mastering suite.",
+      "strengths": [
+        { "match": ["mastering", "beginner", "fast", "professional", "release"], "weight": 2, "reason": "Ozone's assistant gives you a credible mastering starting point in one pass — ideal if mastering isn't your specialty." }
+      ]
+    },
+    {
+      "name": "Soundgoodizer / Soft Clipper",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Mixing & Space",
+      "summary": "One-knob Maximus-based enhancer and a simple soft clipper.",
+      "strengths": [
+        { "match": ["loud", "punchy", "fast", "beginner", "808", "drums"], "weight": 1, "reason": "Soft Clipper on drums/808s adds loudness without pumping; Soundgoodizer is a quick polish knob when you need done over perfect." }
+      ]
+    },
+    {
+      "name": "Saturn 2",
+      "vendor": "FabFilter",
+      "tier": "paid",
+      "category": "Effects & Character",
+      "summary": "Multiband saturation and distortion with deep modulation.",
+      "strengths": [
+        { "match": ["warm", "saturation", "analog", "tape", "glue"], "weight": 2, "reason": "Saturn's tape and tube models add multiband warmth that makes digital mixes feel expensive." },
+        { "match": ["bass", "808", "distortion", "aggressive", "gritty"], "weight": 2, "reason": "multiband drive distorts 808 mids for small-speaker presence while keeping the sub clean." }
+      ]
+    },
+    {
+      "name": "Distructor / Fruity Blood Overdrive",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Effects & Character",
+      "summary": "Stock distortion options from subtle drive to full destruction.",
+      "strengths": [
+        { "match": ["distortion", "gritty", "aggressive", "phonk", "budget", "free"], "weight": 2, "reason": "Distructor's modular cabinet/drive chains cover everything from warm edge to blown-out phonk grit, stock." },
+        { "match": ["808", "bass"], "weight": 1, "reason": "Blood Overdrive remains the classic free trick for adding harmonics to 808s." }
+      ]
+    },
+    {
+      "name": "Vocodex / Pitcher",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Vocals",
+      "summary": "Stock vocoder and real-time pitch correction/harmonization.",
+      "strengths": [
+        { "match": ["vocoder", "robot", "daft punk", "talkbox", "electro"], "weight": 3, "reason": "Vocodex is one of the best vocoders in any DAW for robot/talkbox vocal effects." },
+        { "match": ["vocal", "autotune", "harmony", "trap", "rnb"], "weight": 2, "reason": "Pitcher does hard-tune ('autotune') and MIDI-controlled harmonies stock." }
+      ]
+    },
+    {
+      "name": "Auto-Tune / Melodyne",
+      "vendor": "Antares / Celemony",
+      "tier": "paid",
+      "category": "Vocals",
+      "summary": "The standard names in pitch correction — real-time character vs. surgical editing.",
+      "strengths": [
+        { "match": ["vocal", "autotune", "trap", "pop", "rnb", "drill"], "weight": 3, "reason": "Auto-Tune's retune-speed-zero artifact is the modern vocal sound; Melodyne is the standard for transparent, surgical pitch editing." }
+      ]
+    },
+    {
+      "name": "NewTone",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Vocals",
+      "summary": "FL's stock Melodyne-style pitch editor.",
+      "strengths": [
+        { "match": ["vocal", "pitch", "budget", "free", "chop"], "weight": 2, "reason": "NewTone covers note-by-note vocal pitch editing stock — try it before buying Melodyne." }
+      ]
+    },
+    {
+      "name": "Fruity Love Philter",
+      "vendor": "Image-Line (stock)",
+      "tier": "stock",
+      "category": "Effects & Character",
+      "summary": "Pattern-based multi-filter for rhythmic filtering and gating.",
+      "strengths": [
+        { "match": ["house", "techno", "filter", "buildup", "transition", "movement"], "weight": 2, "reason": "envelope-driven filter sweeps and rhythmic gating for buildups and transitions, stock." }
+      ]
+    },
+    {
+      "name": "Serum FX / Fruity Flanger + Hyper Chorus",
+      "vendor": "Various",
+      "tier": "stock",
+      "category": "Effects & Character",
+      "summary": "Width and modulation tools — chorus, flange, dimension.",
+      "strengths": [
+        { "match": ["wide", "stereo", "lush", "dreamy", "synthwave", "pad"], "weight": 2, "reason": "Hyper Chorus (stock) instantly widens and thickens pads and leads — essential for that lush analog-ensemble feel." }
+      ]
+    },
+    {
+      "name": "Portal / Crystallizer-style granular (or stock Fruity Granulizer)",
+      "vendor": "Output / Image-Line",
+      "tier": "paid",
+      "category": "Effects & Character",
+      "summary": "Granular FX for shimmering, time-smeared textures.",
+      "strengths": [
+        { "match": ["ambient", "granular", "texture", "experimental", "glitch", "ethereal"], "weight": 2, "reason": "granular processing turns plain sources into shimmering, evolving textures — Portal if you can spend, Fruity Granulizer to start stock." }
+      ]
+    },
+    {
+      "name": "Addictive Drums 2 / MODO Drum",
+      "vendor": "XLN Audio / IK Multimedia",
+      "tier": "paid",
+      "category": "Drums & Sampling",
+      "summary": "Realistic acoustic drum kits with MIDI groove libraries.",
+      "strengths": [
+        { "match": ["rock", "metal", "live drums", "acoustic", "band", "indie", "funk"], "weight": 3, "reason": "for realistic acoustic kits with human grooves, a dedicated drum instrument beats one-shots — Addictive Drums is the accessible standard." }
+      ]
+    },
+    {
+      "name": "Splice / FL Studio packs (one-shots)",
+      "vendor": "Splice et al.",
+      "tier": "paid",
+      "category": "Drums & Sampling",
+      "summary": "Sample subscription — the practical source of modern drum sounds.",
+      "strengths": [
+        { "match": ["trap", "drill", "phonk", "drums", "808", "edm", "house", "loop"], "weight": 2, "reason": "modern electronic drums are sample-driven — curated one-shots from Splice (or free FL packs) matter more than any drum synth." }
+      ]
+    },
+    {
+      "name": "Diva / Repro",
+      "vendor": "u-he",
+      "tier": "paid",
+      "category": "Synths & Sound Design",
+      "summary": "The benchmark analog-modeled synths — warm, organic, CPU-hungry.",
+      "strengths": [
+        { "match": ["analog", "warm", "vintage", "synthwave", "80s", "retro"], "weight": 3, "reason": "Diva's analog modeling is widely considered the closest software gets to real vintage hardware — the go-to for warm synthwave and retro tones." },
+        { "match": ["techno", "house", "deep", "organic"], "weight": 2, "reason": "its filters and drift give deep house/techno patches an organic life digital synths lack." }
+      ]
+    },
+    {
+      "name": "Surge XT",
+      "vendor": "Surge Synth Team",
+      "tier": "free",
+      "category": "Synths & Sound Design",
+      "summary": "Free open-source hybrid synth with an enormous feature set.",
+      "strengths": [
+        { "match": ["free", "budget", "experimental", "modular"], "weight": 2, "reason": "Surge XT is absurdly capable for free — wavetable, FM, physical modeling, and effects in one open-source package." }
+      ]
+    },
+    {
+      "name": "Kepler / Spire",
+      "vendor": "Image-Line / Reveal Sound",
+      "tier": "paid",
+      "category": "Synths & Sound Design",
+      "summary": "Polysynths specializing in huge, polished trance/EDM and retro sounds.",
+      "strengths": [
+        { "match": ["trance", "progressive", "big room", "supersaw"], "weight": 2, "reason": "Spire's supersaws and polished factory banks are a trance/progressive staple; Kepler (stock in FL 21.2+) covers vintage poly warmth." }
+      ]
+    },
+    {
+      "name": "Decapitator",
+      "vendor": "Soundtoys",
+      "tier": "paid",
+      "category": "Effects & Character",
+      "summary": "Analog-modeled saturation with five hardware-inspired styles.",
+      "strengths": [
+        { "match": ["warm", "analog", "saturation", "vocal", "drums", "punchy"], "weight": 2, "reason": "Decapitator is the mix-engineer favorite for analog heat — one knob from gentle warmth to roaring drive on drums and vocals." }
+      ]
+    }
+  ],
+  "synonyms": {
+    "hiphop": "hip hop", "hip-hop": "hip hop", "rap": "hip hop", "beats": "hip hop",
+    "808s": "808", "subbass": "sub", "sub-bass": "sub", "basses": "bass", "bassline": "bass", "basslines": "bass",
+    "lo-fi": "lofi", "lo fi": "lofi", "chillhop": "lofi", "lowfi": "lofi",
+    "r&b": "rnb", "randb": "rnb",
+    "dnb": "drum and bass", "d&b": "drum and bass", "drum n bass": "drum and bass", "drum'n'bass": "drum and bass", "liquid": "drum and bass",
+    "atmospheric": "atmosphere", "atmospheres": "atmosphere", "soundscape": "ambient", "soundscapes": "ambient",
+    "pads": "pad", "leads": "lead", "plucks": "pluck", "textures": "texture", "chops": "chop", "chopping": "chop", "chopped": "chop",
+    "vocals": "vocal", "voice": "vocal", "singer": "vocal", "singing": "vocal", "topline": "vocal",
+    "vocalchop": "vocal chop", "growls": "growl", "wobbles": "wobble", "wubs": "wobble",
+    "drum": "drums", "percussion": "drums", "breaks": "break", "breakbeats": "breakbeat",
+    "saturated": "saturation", "saturate": "saturation", "distorted": "distortion", "grit": "gritty", "dirty": "gritty", "crunchy": "gritty",
+    "stutters": "stutter", "glitchy": "glitch", "halftime": "halftime", "half-time": "halftime", "half time": "halftime",
+    "wavy": "dreamy", "ethereal": "ethereal", "spacey": "space", "spacious": "space",
+    "cheap": "budget", "no money": "budget", "broke": "budget", "free plugins": "free",
+    "master": "mastering", "mix": "mixing", "mixdown": "mixing",
+    "sidechaining": "sidechain", "ducking": "sidechain", "pumping": "pump",
+    "cinema": "cinematic", "soundtrack": "score", "movie": "film", "orchestra": "orchestral",
+    "futurebass": "future bass", "synth wave": "synthwave", "retrowave": "synthwave", "vaporwave": "synthwave", "outrun": "synthwave",
+    "uk drill": "drill", "ny drill": "drill",
+    "autotuned": "autotune", "auto-tune": "autotune", "tuned": "autotune",
+    "punch": "punchy", "hard": "aggressive", "heavy": "aggressive", "banger": "aggressive",
+    "mellow": "chill", "relaxing": "chill", "relaxed": "chill", "calm": "chill", "study": "lofi",
+    "old school": "vintage", "oldschool": "vintage", "90s": "boom bap", "classic": "vintage",
+    "sampling": "sample", "samples": "sample", "flip": "sample",
+    "melodies": "melody", "melodic": "melody",
+    "wideness": "wide", "width": "wide", "stereo width": "wide",
+    "loudness": "loud", "slap": "punchy", "knock": "punchy", "knocking": "punchy",
+    "wub": "wobble", "riddim": "riddim", "brostep": "dubstep",
+    "guitars": "guitar", "pianos": "piano", "string": "strings", "violins": "strings", "violin": "strings", "cello": "strings",
+    "epic": "epic", "trailer": "epic", "scoring": "score"
+  }
+}

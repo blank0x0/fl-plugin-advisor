@@ -1,0 +1,14 @@
+{
+  "name": "fl-plugin-advisor",
+  "version": "1.0.0",
+  "description": "Describe the track you want to make; get FL Studio plugin recommendations with reasoning.",
+  "main": "index.js",
+  "bin": { "fl-advisor": "./index.js" },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": { "node": ">=16" },
+  "repository": { "type": "git", "url": "https://github.com/blank0x0/fl-plugin-advisor.git" },
+  "author": "blank0x0",
+  "license": "MIT"
+}
